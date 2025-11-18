@@ -1,0 +1,35 @@
+.ticker-wrap {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f8f9fa;
+    padding: 15px 0;
+    box-sizing: border-box;
+    border-top: 1px solid #dee2e6;
+}
+
+.ticker {
+    display: inline-block;
+    white-space: nowrap;
+    padding-left: 100%;
+    animation: ticker-animation 30s linear infinite;
+}
+
+.ticker span {
+    font-size: 1.1rem;
+    padding-right: 50px; /* Space between repeated text */
+    display: inline-block;
+}
+
+/* Pause animation on hover */
+.ticker-wrap:hover .ticker {
+    animation-play-state: paused;
+}
+
+@keyframes ticker-animation {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-150%);
+    }
+}
